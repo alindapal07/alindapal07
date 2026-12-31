@@ -2,7 +2,7 @@
   <h1>Alinda Pal</h1>
   <h2>Python Backend &amp; Generative AI Developer</h2>
   <h3>Agentic AI · Retrieval-Augmented Generation · FastAPI · MCP</h3>
-  <p><b><a href="https://alindapal-portfolio-v2.vercel.app/">Portfolio</a></b> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/alinda-pal/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:alindapal07@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/alindapal07?tab=repositories">Repositories</a></p>
+  <p><b><a href="https://alindapal-portfolio-v2.vercel.app/">Portfolio</a></b> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/alindapal">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:alindapal07@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/alindapal07?tab=repositories">Repositories</a></p>
   <sub>Kolkata, India · B.Tech 2026 · +91 86703 46002 · Open to AI &amp; Backend roles</sub>
 </div>
 
@@ -29,7 +29,7 @@ I enjoy designing the connection between reliable backend services and useful AI
 | **[Daily Task Tracker](https://github.com/alindapal07/Daily_Task_Tracker)** | Asynchronous FastAPI backend with PostgreSQL, SQLAlchemy, JWT authentication, task filters, pagination and exports. |
 | **[Customer Sentiment Analysis](https://github.com/alindapal07/Customer-Sentiment-Analysis-Gen-AI)** | Generative AI application for structured sentiment, emotion, urgency and actionable insights, using FastAPI and LangChain. |
 | **[Slotify — IoT Smart Parking](https://github.com/alindapal07/SLOTIFY-IOT-BASED-SMART-CAR-PARKING-SYSTEM)** | MERN marketplace with ESP32 sensor telemetry, real-time occupancy, role-based workflows, concurrent booking and QR-based vehicle access. |
-| **[Planetory — Space Explorer](https://github.com/alindapal07/Near-Earth-Object-Detector)** | Interactive 3D solar system and near-Earth object explorer with React, Three.js and NASA data. [Live demo](https://near-earth-object-detector.vercel.app/). |
+| **[Planetory — Space Explorer](https://github.com/alindapal07/Near-Earth-Object-Detector)** | Interactive 3D solar system and near-Earth object explorer with React, Three.js and NASA data. [Live demo](https://near-earth-object-detector.vercel.app/?date=2027-02-22T06%3A54%3A02.347Z). |
 | **[Cineva — Movie Discovery](https://github.com/alindapal07/Movie-Streaming-Application-React-)** | React application for film discovery, API-driven browsing and trailer exploration. |
 
 <details>
