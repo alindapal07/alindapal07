@@ -9,7 +9,7 @@
   <sub>Kolkata, West Bengal, India · +91 86703 46002 · B.Tech (2026)</sub>
 </div>
 
-> I build AI-powered applications and asynchronous backend systems with Python, FastAPI, LangChain, LangGraph and MCP. I am currently a Junior IT Associate apprentice, focused on reliable agent workflows, retrieval and tool integration.
+> I’m a Junior IT Associate apprentice at BASSETTI India, building Python backend services and Generative AI applications. My focus is authenticated asynchronous APIs, retrieval-augmented generation (RAG), and tool-enabled agent workflows with LangGraph and MCP.
 
 <div align="center">
   <a href="#featured-work">Featured work</a> &nbsp; / &nbsp;
@@ -25,15 +25,15 @@
 <td width="50%" valign="top">
   <sub>01 / AGENTIC AI</sub><br/>
   <h3><a href="https://github.com/alindapal07/QnAGPT-Personalised-ChatBot">QnAGPT</a></h3>
-  Multi-user AI workspace with corrective RAG, user-scoped Qdrant vector search (MMR), evidence grading, query rewriting, web verification and MCP approval gates.<br/><br/>
+  Multi-user AI workspace with authenticated, user-scoped Qdrant retrieval, a 21-node LangGraph corrective RAG (CRAG) workflow, web verification, and MCP human approval gates.<br/><br/>
   <code>LangGraph</code> <code>Qdrant</code> <code>MCP</code> <code>Streamlit</code><br/><br/>
-  <b>21</b> workflow nodes · <b>5</b> document formats · <b>110</b> documented tests<br/><br/>
-  <a href="https://github.com/alindapal07/QnAGPT-Personalised-ChatBot">View code ↗</a> · <a href="https://qnagpt-personalised-chatbot.streamlit.app/">Live demo ↗</a>
+  <b>5</b> document formats · <b>204/204</b> release-tree tests passed<br/><b>Recall@5: 1.0000</b> · <b>MRR@5: 0.9462</b> on 35 held-out retrieval requests (frozen corpus).<br/><br/>
+  <a href="https://github.com/alindapal07/QnAGPT-Personalised-ChatBot">View code ↗</a> · <a href="https://qnagpt-personalised-chatbot.streamlit.app/">Live demo ↗</a><br/><a href="https://github.com/alindapal07/QnAGPT-Personalised-ChatBot/blob/53a82d3b3853d3f6ff961d9fe8f36a7edaade824/docs/engineering/DAY_2_REPORT.md">Day 2 evaluation &amp; reproduction ↗</a><br/><sub>Retrieval metrics only; provider-backed generation quality remains unevaluated due to quota.</sub>
 </td>
 <td width="50%" valign="top">
   <sub>02 / GENAI APPLICATION</sub><br/>
   <h3><a href="https://github.com/alindapal07/youtube-ai-assistant">YouTube Smart AI Assistant</a></h3>
-  Chrome side-panel assistant with transcript-based Q&amp;A, notes and clickable timestamp citations.<br/><br/>
+  Manifest V3 Chrome extension with FastAPI and persistent FAISS retrieval. Supports transcript-grounded Q&amp;A, summaries, study notes, interview questions and clickable timestamp citations.<br/><br/>
   <code>FastAPI</code> <code>React</code> <code>FAISS</code> <code>Groq</code><br/><br/>
   <b>21</b> documented offline backend tests<br/><br/>
   <a href="https://github.com/alindapal07/youtube-ai-assistant">View code ↗</a>
@@ -43,25 +43,25 @@
 <td valign="top">
   <sub>03 / PYTHON BACKEND</sub><br/>
   <h3><a href="https://github.com/alindapal07/Daily_Task_Tracker">Daily Task Tracker</a></h3>
-  Async task-management API with JWT authentication, filters, pagination and JSON/CSV exports.<br/><br/>
+  10 asynchronous FastAPI task routes with PostgreSQL, JWT access/refresh authentication, token rotation, filtering, pagination and JSON/CSV/PDF exports. Alembic migrations manage schema changes.<br/><br/>
   <code>FastAPI</code> <code>AsyncIO</code> <code>PostgreSQL</code><br/><br/>
   <a href="https://github.com/alindapal07/Daily_Task_Tracker">View code ↗</a>
 </td>
 <td valign="top">
-  <sub>04 / APPLIED AI</sub><br/>
-  <h3><a href="https://github.com/alindapal07/Customer-Sentiment-Analysis-Gen-AI">Customer Sentiment Analysis</a></h3>
-  Structured analysis of sentiment, emotion, urgency and customer feedback.<br/><br/>
-  <code>Python</code> <code>LangChain</code> <code>FastAPI</code><br/><br/>
-  <a href="https://github.com/alindapal07/Customer-Sentiment-Analysis-Gen-AI">View code ↗</a>
+  <sub>04 / MCP TOOLING</sub><br/>
+  <h3><a href="https://github.com/alindapal07/Test-MCP-Remote-Server">Local Expense Tracker</a></h3>
+  FastMCP server exposes discoverable expense CRUD operations with validated inputs, structured tool responses and persistent SQLite storage.<br/><br/>
+  <code>Python</code> <code>FastMCP</code> <code>SQLite</code><br/><br/>
+  <a href="https://github.com/alindapal07/Test-MCP-Remote-Server">View code ↗</a>
 </td>
 </tr>
 <tr>
 <td valign="top">
-  <sub>05 / FULL STACK + IOT</sub><br/>
-  <h3><a href="https://github.com/alindapal07/SLOTIFY-IOT-BASED-SMART-CAR-PARKING-SYSTEM">Slotify</a></h3>
-  Smart parking marketplace with live sensor telemetry, concurrent bookings and QR access.<br/><br/>
-  <code>ESP32</code> <code>MERN</code> <code>Socket.IO</code><br/><br/>
-  <a href="https://github.com/alindapal07/SLOTIFY-IOT-BASED-SMART-CAR-PARKING-SYSTEM">View code ↗</a>
+  <sub>05 / APPLIED AI</sub><br/>
+  <h3><a href="https://github.com/alindapal07/Customer-Sentiment-Analysis-Gen-AI">Customer Sentiment Analysis</a></h3>
+  FastAPI service converts customer feedback into validated structured sentiment, emotion, urgency and suggested actions using LLM inference.<br/><br/>
+  <code>Python</code> <code>LangChain</code> <code>FastAPI</code><br/><br/>
+  <a href="https://github.com/alindapal07/Customer-Sentiment-Analysis-Gen-AI">View code ↗</a>
 </td>
 <td valign="top">
   <sub>06 / NASA SPACE APPS</sub><br/>
@@ -73,10 +73,11 @@
 </tr>
 <tr>
 <td valign="top">
-  <sub>07 / MCP TOOLING</sub><br/>
-  <h3>Local Expense Tracker</h3>
-  Local backend project: MCP server offering structured expense-management tools with persistent SQLite storage.<br/><br/>
-  <code>Python</code> <code>FastMCP</code> <code>SQLite</code>
+  <sub>07 / FULL STACK + IOT</sub><br/>
+  <h3><a href="https://github.com/alindapal07/SLOTIFY-IOT-BASED-SMART-CAR-PARKING-SYSTEM">Slotify</a></h3>
+  Smart parking marketplace with Wi-Fi sensor telemetry from an ESP32 prototype, concurrent bookings and QR access.<br/><br/>
+  <code>ESP32</code> <code>MERN</code> <code>Socket.IO</code><br/><br/>
+  <a href="https://github.com/alindapal07/SLOTIFY-IOT-BASED-SMART-CAR-PARKING-SYSTEM">View code ↗</a>
 </td>
 <td valign="top">
   <sub>08 / FRONTEND</sub><br/>
@@ -107,7 +108,7 @@
 <table width="100%">
 <tr><td width="25%"><b>AI + Agents</b></td><td><code>LangChain</code> <code>LangGraph</code> <code>LLMs</code> <code>MCP</code> <code>FastMCP</code> <code>Groq</code> <code>Hugging Face</code></td></tr>
 <tr><td><b>Backend &amp; APIs</b></td><td><code>Python</code> <code>FastAPI</code> <code>AsyncIO</code> <code>Pydantic</code> <code>SQLAlchemy</code> <code>Alembic</code> <code>REST</code> <code>OAuth 2.0</code> <code>JWT</code></td></tr>
-<tr><td><b>Search &amp; RAG</b></td><td><code>Qdrant</code> <code>FAISS</code> <code>CRAG</code> <code>MMR</code><br/><sub>Familiarity: BM25, hybrid retrieval, RRF and reranking.</sub></td></tr>
+<tr><td><b>Search &amp; RAG</b></td><td><code>Qdrant</code> <code>FAISS</code> <code>CRAG</code> <code>MMR</code><br/><sub>BM25 and RRF evaluated experimentally; familiar with reranking. See QnAGPT’s published evaluation report.</sub></td></tr>
 <tr><td><b>Data</b></td><td><code>PostgreSQL</code> <code>SQLite</code> <code>MySQL</code> <code>MongoDB</code> <code>SQL</code></td></tr>
 <tr><td><b>Full-stack</b></td><td><code>Java</code> <code>JavaScript</code> <code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Express</code> <code>Three.js</code></td></tr>
 <tr><td><b>Engineering</b></td><td><code>Git</code> <code>GitHub</code> <code>Docker</code> <code>Postman</code> <code>VS Code</code></td></tr>
@@ -117,16 +118,16 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><sub>2026 – PRESENT</sub><br/><b>Junior IT Associate · Apprenticeship</b><br/>Python, FastAPI, AsyncIO, GenAI agents, MCP and RAG.</td>
+<td width="50%" valign="top"><sub>2026 – PRESENT</sub><br/><b>Junior IT Associate · BASSETTI India · Apprenticeship</b><br/>Python, FastAPI, AsyncIO, GenAI agents, MCP and RAG.</td>
 <td width="50%" valign="top"><sub>OCT 2024</sub><br/><b>NASA Space Apps · Galactic Problem Solver</b><br/>Team coordinator for Planetory, a five-member project.</td>
 </tr>
 <tr>
-<td valign="top"><sub>2022 – 2026</sub><br/><b>B.Tech · SVIST, MAKAUT</b><br/>Final-year thesis: IoT-Based Smart Car Parking System.</td>
+<td valign="top"><sub>2022 – 2026</sub><br/><b>B.Tech · Maulana Abul Kalam Azad University of Technology (MAKAUT)</b><br/>CGPA 7.83/10 · SVIST (affiliated college).<br/>Final-year thesis: IoT-Based Smart Car Parking System.</td>
 <td valign="top"><sub>2026</sub><br/><b>College event coordinator</b><br/>26 participants across 13 teams; planned and delivered the final-year ramp walk.</td>
 </tr>
 <tr>
-<td valign="top"><b>AI Engineering training</b><br/>PySpider, Kolkata · Retrieval, agents and LLM integration.</td>
-<td valign="top"><b>Professional certifications</b><br/>QSpiders Java Full Stack · <a href="https://www.edureka.co/certificates/mycertificate/2132cdd0b13ed82c914aaa49e752c778">Edureka React.js</a> · <a href="https://www.edureka.co/certificates/mycertificate/b87ea3b7f0a4c9dbd0d5f5e083f892f8">Node.js</a></td>
+<td valign="top"><b>AI Engineering training</b><br/>PySpiders, Kolkata · Since Jan 2026 · Python backend, retrieval, agents and LLM integration.</td>
+<td valign="top"><b>Professional certifications</b><br/>QSpiders Java Full Stack · <a href="https://www.edureka.co/certificates/mycertificate/2132cdd0b13ed82c914aaa49e752c778">Edureka React.js</a> · <a href="https://www.edureka.co/my-certificate/b87ea3b7f0a4c9dbd0d5f5e083f892f8">Node.js</a></td>
 </tr>
 </table>
 
