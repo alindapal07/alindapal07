@@ -25,7 +25,7 @@
 <td width="50%" valign="top">
   <sub>01 / AGENTIC AI</sub><br/>
   <h3><a href="https://github.com/alindapal07/QnAGPT-Personalised-ChatBot">QnAGPT</a></h3>
-  Multi-user AI workspace with corrective RAG, hybrid retrieval, MCP tools and tenant isolation.<br/><br/>
+  Multi-user AI workspace with corrective RAG, user-scoped Qdrant vector search (MMR), evidence grading, query rewriting, web verification and MCP approval gates.<br/><br/>
   <code>LangGraph</code> <code>Qdrant</code> <code>MCP</code> <code>Streamlit</code><br/><br/>
   <b>21</b> workflow nodes · <b>5</b> document formats · <b>110</b> documented tests<br/><br/>
   <a href="https://github.com/alindapal07/QnAGPT-Personalised-ChatBot">View code ↗</a> · <a href="https://qnagpt-personalised-chatbot.streamlit.app/">Live demo ↗</a>
@@ -43,7 +43,7 @@
 <td valign="top">
   <sub>03 / PYTHON BACKEND</sub><br/>
   <h3><a href="https://github.com/alindapal07/Daily_Task_Tracker">Daily Task Tracker</a></h3>
-  Async task-management API with secure authentication, filters, pagination and exports.<br/><br/>
+  Async task-management API with JWT authentication, filters, pagination and JSON/CSV exports.<br/><br/>
   <code>FastAPI</code> <code>AsyncIO</code> <code>PostgreSQL</code><br/><br/>
   <a href="https://github.com/alindapal07/Daily_Task_Tracker">View code ↗</a>
 </td>
@@ -66,16 +66,16 @@
 <td valign="top">
   <sub>06 / NASA SPACE APPS</sub><br/>
   <h3><a href="https://github.com/alindapal07/Near-Earth-Object-Detector">Planetory</a></h3>
-  Interactive 3D solar system and near-Earth object explorer using NASA data.<br/><br/>
+  Original NASA Space Apps interactive 3D solar system and near-Earth object explorer using NASA data.<br/><br/>
   <code>React</code> <code>Three.js</code> <code>NASA APIs</code><br/><br/>
-  <a href="https://github.com/alindapal07/Near-Earth-Object-Detector">View code ↗</a> · <a href="https://near-earth-object-detector.vercel.app/?date=2027-02-22T06%3A54%3A02.347Z">Live demo ↗</a>
+  <a href="https://github.com/alindapal07/Near-Earth-Object-Detector">View code ↗</a> · <a href="https://near-earth-object-detector.vercel.app/">Original explorer demo ↗</a>
 </td>
 </tr>
 <tr>
 <td valign="top">
   <sub>07 / MCP TOOLING</sub><br/>
   <h3>Local Expense Tracker</h3>
-  MCP server offering structured expense-management tools with persistent SQLite storage.<br/><br/>
+  Local backend project: MCP server offering structured expense-management tools with persistent SQLite storage.<br/><br/>
   <code>Python</code> <code>FastMCP</code> <code>SQLite</code>
 </td>
 <td valign="top">
@@ -107,7 +107,7 @@
 <table width="100%">
 <tr><td width="25%"><b>AI + Agents</b></td><td><code>LangChain</code> <code>LangGraph</code> <code>LLMs</code> <code>MCP</code> <code>FastMCP</code> <code>Groq</code> <code>Hugging Face</code></td></tr>
 <tr><td><b>Backend &amp; APIs</b></td><td><code>Python</code> <code>FastAPI</code> <code>AsyncIO</code> <code>Pydantic</code> <code>SQLAlchemy</code> <code>Alembic</code> <code>REST</code> <code>OAuth 2.0</code> <code>JWT</code></td></tr>
-<tr><td><b>Search &amp; RAG</b></td><td><code>Qdrant</code> <code>FAISS</code> <code>BM25</code> <code>Hybrid retrieval</code> <code>CRAG</code> <code>RRF</code> <code>Reranking</code> <code>MMR</code></td></tr>
+<tr><td><b>Search &amp; RAG</b></td><td><code>Qdrant</code> <code>FAISS</code> <code>CRAG</code> <code>MMR</code><br/><sub>Familiarity: BM25, hybrid retrieval, RRF and reranking.</sub></td></tr>
 <tr><td><b>Data</b></td><td><code>PostgreSQL</code> <code>SQLite</code> <code>MySQL</code> <code>MongoDB</code> <code>SQL</code></td></tr>
 <tr><td><b>Full-stack</b></td><td><code>Java</code> <code>JavaScript</code> <code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Express</code> <code>Three.js</code></td></tr>
 <tr><td><b>Engineering</b></td><td><code>Git</code> <code>GitHub</code> <code>Docker</code> <code>Postman</code> <code>VS Code</code></td></tr>
